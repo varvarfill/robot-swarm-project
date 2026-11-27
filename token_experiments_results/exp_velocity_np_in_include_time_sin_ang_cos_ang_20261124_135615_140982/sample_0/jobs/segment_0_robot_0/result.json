@@ -1,0 +1,85 @@
+{
+  "recording_id": "data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4",
+  "segment_id": 0,
+  "robot_id": 0,
+  "robot_index": 0,
+  "angle_model": {
+    "mode": "measured"
+  },
+  "equations": [
+    "-1.3040341761287686 * push_y{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+    "-0.24368379949879276 * sin_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0}"
+  ],
+  "separate_coordinates": false,
+  "derivative_metrics": {
+    "x": {
+      "rmse": 1.665983990408972,
+      "mae": 1.2703482203529164,
+      "r2": 0.0426642462303477,
+      "n_points": 1693
+    },
+    "y": {
+      "rmse": 1.6691072856880376,
+      "mae": 1.3145262920136083,
+      "r2": 0.010270778788874613,
+      "n_points": 1693
+    }
+  },
+  "sampler": {
+    "name": "TPESampler",
+    "n_startup_trials": 5
+  },
+  "score_scope": "train_field_plus_complexity",
+  "params": {
+    "smoothing_mode": "external",
+    "smoothing": "savgol",
+    "smooth_window": 7,
+    "smooth_polyorder": 3,
+    "population_size": 12
+  },
+  "train_score": 0.9864900923124554,
+  "processing": {
+    "smoothing_mode": "external",
+    "smoothing": "savgol",
+    "derivative_method": "savgol",
+    "window_length": 7,
+    "polyorder": 3,
+    "boundary": 7,
+    "coordinate_smoothing": true
+  },
+  "selection": {
+    "velocity_nrmse": 0.9864900923124554,
+    "complexity": 8,
+    "condition_max": 1.0,
+    "min_relative_row_norm": 1.0
+  },
+  "trials": [
+    {
+      "number": 0,
+      "state": "COMPLETE",
+      "value": 0.9864900923124554,
+      "params": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "smooth_window": 7,
+        "smooth_polyorder": 3,
+        "population_size": 12
+      },
+      "processing": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "derivative_method": "savgol",
+        "window_length": 7,
+        "polyorder": 3,
+        "boundary": 7,
+        "coordinate_smoothing": true
+      },
+      "selection": {
+        "velocity_nrmse": 0.9864900923124554,
+        "complexity": 8,
+        "condition_max": 1.0,
+        "min_relative_row_norm": 1.0
+      }
+    }
+  ]
+}

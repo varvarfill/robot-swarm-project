@@ -1,0 +1,85 @@
+{
+  "recording_id": "data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4",
+  "segment_id": 0,
+  "robot_id": 46,
+  "robot_index": 6,
+  "angle_model": {
+    "mode": "measured"
+  },
+  "equations": [
+    "1.403703759582841 * vel_lag_x{power: 1.0} * x{power: 1.0} + 0.0 = y{power: 1.0} * dx/dx0{power: 1.0}",
+    "-13.724622600453271 * push_x{power: 1.0} * x{power: 1.0} + -6.963854554022019 * wall_y{power: 1.0} * x{power: 1.0} + 0.5554206677704803 * dx/dx0{power: 1.0} * vel_lag_y{power: 1.0} + -3.0838456098850897 = y{power: 1.0} * dy/dx0{power: 1.0}"
+  ],
+  "separate_coordinates": false,
+  "derivative_metrics": {
+    "x": {
+      "rmse": 1.5562746947770199,
+      "mae": 1.205168577197804,
+      "r2": 0.12268754509287538,
+      "n_points": 1693
+    },
+    "y": {
+      "rmse": 1.7061724262452231,
+      "mae": 1.3548946612824473,
+      "r2": 0.01924252364969281,
+      "n_points": 1693
+    }
+  },
+  "sampler": {
+    "name": "TPESampler",
+    "n_startup_trials": 5
+  },
+  "score_scope": "train_field_plus_complexity",
+  "params": {
+    "smoothing_mode": "external",
+    "smoothing": "savgol",
+    "smooth_window": 7,
+    "smooth_polyorder": 3,
+    "population_size": 12
+  },
+  "train_score": 0.9588214047136663,
+  "processing": {
+    "smoothing_mode": "external",
+    "smoothing": "savgol",
+    "derivative_method": "savgol",
+    "window_length": 7,
+    "polyorder": 3,
+    "boundary": 7,
+    "coordinate_smoothing": true
+  },
+  "selection": {
+    "velocity_nrmse": 0.9588214047136663,
+    "complexity": 20,
+    "condition_max": 1.771648096826421,
+    "min_relative_row_norm": 0.31245775994374647
+  },
+  "trials": [
+    {
+      "number": 0,
+      "state": "COMPLETE",
+      "value": 0.9588214047136663,
+      "params": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "smooth_window": 7,
+        "smooth_polyorder": 3,
+        "population_size": 12
+      },
+      "processing": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "derivative_method": "savgol",
+        "window_length": 7,
+        "polyorder": 3,
+        "boundary": 7,
+        "coordinate_smoothing": true
+      },
+      "selection": {
+        "velocity_nrmse": 0.9588214047136663,
+        "complexity": 20,
+        "condition_max": 1.771648096826421,
+        "min_relative_row_norm": 0.31245775994374647
+      }
+    }
+  ]
+}

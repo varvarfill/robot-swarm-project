@@ -1,0 +1,139 @@
+{
+  "recording_id": "data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4",
+  "segment_id": 0,
+  "robot_id": 46,
+  "robot_index": 6,
+  "angle_model": {
+    "mode": "measured"
+  },
+  "equations": [
+    "0.39750165005788496 * vel_lag_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+    "0.6788646855688036 * vel_lag_y{power: 1.0} * x{power: 1.0} + 0.6086699878729781 * x{power: 1.0} * y{power: 1.0} + -15.60791600488265 = dy/dx0{power: 1.0} * y{power: 1.0}"
+  ],
+  "separate_coordinates": false,
+  "derivative_metrics": {
+    "x": {
+      "rmse": 1.4385355837360656,
+      "mae": 1.1343194219394446,
+      "r2": 0.2504113508824798,
+      "n_points": 1693
+    },
+    "y": {
+      "rmse": 1.6376481637904612,
+      "mae": 1.2904838968672918,
+      "r2": 0.09644000424596344,
+      "n_points": 1693
+    }
+  },
+  "sampler": {
+    "name": "TPESampler",
+    "n_startup_trials": 5
+  },
+  "score_scope": "train_field_plus_complexity",
+  "params": {
+    "smoothing_mode": "external",
+    "smoothing": "savgol",
+    "smooth_window": 7,
+    "smooth_polyorder": 3,
+    "population_size": 12
+  },
+  "train_score": 0.905016386232249,
+  "processing": {
+    "smoothing_mode": "external",
+    "smoothing": "savgol",
+    "derivative_method": "savgol",
+    "window_length": 7,
+    "polyorder": 3,
+    "boundary": 7,
+    "coordinate_smoothing": true
+  },
+  "selection": {
+    "velocity_nrmse": 0.905016386232249,
+    "complexity": 14,
+    "condition_max": 1.0,
+    "min_relative_row_norm": 0.3502172563625077
+  },
+  "trials": [
+    {
+      "number": 0,
+      "state": "COMPLETE",
+      "value": 0.9131415600048334,
+      "params": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "smooth_window": 7,
+        "smooth_polyorder": 3,
+        "population_size": 12
+      },
+      "processing": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "derivative_method": "savgol",
+        "window_length": 7,
+        "polyorder": 3,
+        "boundary": 7,
+        "coordinate_smoothing": true
+      },
+      "selection": {
+        "velocity_nrmse": 0.9131415600048334,
+        "complexity": 8,
+        "condition_max": 1.0,
+        "min_relative_row_norm": 0.3502172563625077
+      }
+    },
+    {
+      "number": 1,
+      "state": "COMPLETE",
+      "value": 0.905016386232249,
+      "params": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "smooth_window": 7,
+        "smooth_polyorder": 3,
+        "population_size": 12
+      },
+      "processing": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "derivative_method": "savgol",
+        "window_length": 7,
+        "polyorder": 3,
+        "boundary": 7,
+        "coordinate_smoothing": true
+      },
+      "selection": {
+        "velocity_nrmse": 0.905016386232249,
+        "complexity": 14,
+        "condition_max": 1.0,
+        "min_relative_row_norm": 0.3502172563625077
+      }
+    },
+    {
+      "number": 2,
+      "state": "COMPLETE",
+      "value": 0.9132695880153399,
+      "params": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "smooth_window": 7,
+        "smooth_polyorder": 3,
+        "population_size": 12
+      },
+      "processing": {
+        "smoothing_mode": "external",
+        "smoothing": "savgol",
+        "derivative_method": "savgol",
+        "window_length": 7,
+        "polyorder": 3,
+        "boundary": 7,
+        "coordinate_smoothing": true
+      },
+      "selection": {
+        "velocity_nrmse": 0.9132695880153399,
+        "complexity": 7,
+        "condition_max": 1.0,
+        "min_relative_row_norm": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+Traceback (most recent call last):
+  File [35m"<frozen runpy>"[0m, line [35m198[0m, in [35m_run_module_as_main[0m
+  File [35m"<frozen runpy>"[0m, line [35m88[0m, in [35m_run_code[0m
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_worker.py"[0m, line [35m25[0m, in [35m<module>[0m
+    [31mmain[0m[1;31m()[0m
+    [31m~~~~[0m[1;31m^^[0m
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_worker.py"[0m, line [35m20[0m, in [35mmain[0m
+    result=discover_robot(job)
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_worker.py"[0m, line [35m8[0m, in [35mdiscover_robot[0m
+    from optimizer.swarm_optimizer import SwarmOptunaOptimizer
+  File [35m"/home/fill/Python-projects/NIR/optimizer/swarm_optimizer.py"[0m, line [35m4[0m, in [35m<module>[0m
+    from scipy.signal import savgol_filter
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/signal/__init__.py"[0m, line [35m307[0m, in [35m<module>[0m
+    from ._support_alternative_backends import *
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/signal/_support_alternative_backends.py"[0m, line [35m7[0m, in [35m<module>[0m
+    [1;31mfrom ._signal_api import *[0m   # noqa: F403
+    [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/signal/_signal_api.py"[0m, line [35m25[0m, in [35m<module>[0m
+    [1;31mfrom ._peak_finding import *[0m         # noqa: F403
+    [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/signal/_peak_finding.py"[0m, line [35m8[0m, in [35m<module>[0m
+    from scipy.stats import scoreatpercentile
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/stats/__init__.py"[0m, line [35m600[0m, in [35m<module>[0m
+    from ._stats_py import *
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/stats/_stats_py.py"[0m, line [35m50[0m, in [35m<module>[0m
+    from . import distributions
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/stats/distributions.py"[0m, line [35m8[0m, in [35m<module>[0m
+    [1;31mfrom ._distn_infrastructure import (rv_discrete, rv_continuous, rv_frozen)[0m  # noqa: F401
+    [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/stats/_distn_infrastructure.py"[0m, line [35m28[0m, in [35m<module>[0m
+    from scipy import integrate
+  File [35m"<frozen importlib._bootstrap>"[0m, line [35m1431[0m, in [35m_handle_fromlist[0m
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/__init__.py"[0m, line [35m137[0m, in [35m__getattr__[0m
+    return [31m_importlib.import_module[0m[1;31m(f'scipy.{name}')[0m
+           [31m~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^[0m
+  File [35m"/usr/lib/python3.14/importlib/__init__.py"[0m, line [35m88[0m, in [35mimport_module[0m
+    return [31m_bootstrap._gcd_import[0m[1;31m(name[level:], package, level)[0m
+           [31m~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/integrate/__init__.py"[0m, line [35m108[0m, in [35m<module>[0m
+    from ._ivp import (solve_ivp, OdeSolution, DenseOutput,
+                       OdeSolver, RK23, RK45, DOP853, Radau, BDF, LSODA)
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/integrate/_ivp/__init__.py"[0m, line [35m2[0m, in [35m<module>[0m
+    from .ivp import solve_ivp
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/integrate/_ivp/ivp.py"[0m, line [35m4[0m, in [35m<module>[0m
+    from .radau import Radau
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/integrate/_ivp/radau.py"[0m, line [35m37[0m, in [35m<module>[0m
+    P = np.array([
+        [13/3 + 7*S6/3, -23/3 - 22*S6/3, 10/3 + 5 * S6],
+        [13/3 - 7*S6/3, -23/3 + 22*S6/3, 10/3 - 5 * S6],
+        [1/3, -8/3, 10/3]])
+[1;35mKeyboardInterrupt[0m

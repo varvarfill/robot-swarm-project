@@ -1,0 +1,55 @@
+Traceback (most recent call last):
+  File [35m"<frozen runpy>"[0m, line [35m198[0m, in [35m_run_module_as_main[0m
+  File [35m"<frozen runpy>"[0m, line [35m88[0m, in [35m_run_code[0m
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_worker.py"[0m, line [35m25[0m, in [35m<module>[0m
+    [31mmain[0m[1;31m()[0m
+    [31m~~~~[0m[1;31m^^[0m
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_worker.py"[0m, line [35m20[0m, in [35mmain[0m
+    result=discover_robot(job)
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_worker.py"[0m, line [35m8[0m, in [35mdiscover_robot[0m
+    from optimizer.swarm_optimizer import SwarmOptunaOptimizer
+  File [35m"/home/fill/Python-projects/NIR/optimizer/swarm_optimizer.py"[0m, line [35m4[0m, in [35m<module>[0m
+    from scipy.signal import savgol_filter
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/signal/__init__.py"[0m, line [35m307[0m, in [35m<module>[0m
+    from ._support_alternative_backends import *
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/signal/_support_alternative_backends.py"[0m, line [35m7[0m, in [35m<module>[0m
+    [1;31mfrom ._signal_api import *[0m   # noqa: F403
+    [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/signal/_signal_api.py"[0m, line [35m23[0m, in [35m<module>[0m
+    [1;31mfrom ._spectral_py import *[0m         # noqa: F403
+    [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/signal/_spectral_py.py"[0m, line [35m19[0m, in [35m<module>[0m
+    @[31m_deprecate_positional_args[0m[1;31m(version="1.19.0")[0m
+     [31m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/scipy/_lib/deprecation.py"[0m, line [35m209[0m, in [35m_inner_deprecate_positional_args[0m
+    sig = signature(f)
+  File [35m"/usr/lib/python3.14/inspect.py"[0m, line [35m3323[0m, in [35msignature[0m
+    return [31mSignature.from_callable[0m[1;31m(obj, follow_wrapped=follow_wrapped,[0m
+           [31m~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+                                   [1;31mglobals=globals, locals=locals, eval_str=eval_str,[0m
+                                   [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+                                   [1;31mannotation_format=annotation_format)[0m
+                                   [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/usr/lib/python3.14/inspect.py"[0m, line [35m3038[0m, in [35mfrom_callable[0m
+    return _signature_from_callable(obj, sigcls=cls,
+                                    follow_wrapper_chains=follow_wrapped,
+                                    globals=globals, locals=locals, eval_str=eval_str,
+                                    annotation_format=annotation_format)
+  File [35m"/usr/lib/python3.14/inspect.py"[0m, line [35m2512[0m, in [35m_signature_from_callable[0m
+    return _signature_from_function(sigcls, obj,
+                                    skip_bound_arg=skip_bound_arg,
+                                    globals=globals, locals=locals, eval_str=eval_str,
+                                    annotation_format=annotation_format)
+  File [35m"/usr/lib/python3.14/inspect.py"[0m, line [35m2399[0m, in [35m_signature_from_function[0m
+    return cls(parameters,
+               return_annotation=annotations.get('return', _empty),
+               __validate_parameters__=is_duck_function)
+  File [35m"/usr/lib/python3.14/inspect.py"[0m, line [35m3028[0m, in [35m__init__[0m
+    params = OrderedDict((param.name, param) for param in parameters)
+  File [35m"/usr/lib/python3.14/inspect.py"[0m, line [35m3028[0m, in [35m<genexpr>[0m
+    params = OrderedDict(([1;31mparam.name[0m, param) for param in parameters)
+                          [1;31m^^^^^^^^^^[0m
+  File [35m"/usr/lib/python3.14/inspect.py"[0m, line [35m2734[0m, in [35mname[0m
+    @property
+    
+[1;35mKeyboardInterrupt[0m

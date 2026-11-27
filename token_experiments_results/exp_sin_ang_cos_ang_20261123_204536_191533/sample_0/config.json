@@ -1,0 +1,103 @@
+{
+  "data_path": null,
+  "time_path": null,
+  "output_dir": "/home/fill/Python-projects/NIR/token_experiments_results/exp_sin_ang_cos_ang_20261123_204536_191533/sample_0",
+  "train_fraction": 0.6,
+  "validation_fraction": 0.2,
+  "num_segments": 1,
+  "segment_id": 0,
+  "features": {
+    "velocity": false,
+    "contacts": true,
+    "walls": true,
+    "near_lag_steps": 2,
+    "far_lag_steps": 3,
+    "robot_diameter": 4.87,
+    "contact_factor": 1.1,
+    "wall_band_factor": 0.25,
+    "source": "raw",
+    "np_in": false,
+    "velocity_windows": [],
+    "revolution_displacement": false,
+    "angular_velocity_window": null
+  },
+  "arena": {
+    "mode": "manual",
+    "center": [
+      0.0,
+      0.0
+    ],
+    "radius": 18.565,
+    "unit": "data_unit",
+    "physical_arena_radius_input": 21.0
+  },
+  "scaling": {
+    "enabled": false,
+    "scale": null
+  },
+  "search": {
+    "smoothing_mode": [
+      "external"
+    ],
+    "smoothing": [
+      "savgol"
+    ],
+    "derivative_method": "savgol",
+    "poly_window": 7,
+    "poly_order": 2,
+    "use_smoothing": true,
+    "sigma": 1.0,
+    "external_sigma": 1.0,
+    "trials": 3,
+    "epochs": 15,
+    "population_min": 12,
+    "population_max": 12,
+    "population_size": [
+      12,
+      12
+    ],
+    "terms": 7,
+    "boundary": 7,
+    "window_length": [
+      7,
+      7
+    ],
+    "polyorder": [
+      3,
+      3
+    ],
+    "data_fun_pow": 1,
+    "angle_tokens": [
+      "sin_ang",
+      "cos_ang"
+    ],
+    "include_time": false,
+    "timeout_seconds": 360000,
+    "verbose_epde": false,
+    "ranking_top": 3
+  },
+  "max_workers": 6,
+  "seed": 42,
+  "run_tedeous": false,
+  "tedeous": {
+    "device": "cpu",
+    "epochs": 5000,
+    "neurons": 30,
+    "lr": 0.001,
+    "info_string_every": 5
+  },
+  "forecast_points": 21,
+  "angle_model": "measured",
+  "separate_coordinates": false,
+  "run_numerical_checks": true,
+  "project_geometry": true,
+  "evaluation_savgol": {
+    "window_length": 7,
+    "polyorder": 3
+  },
+  "logging": {
+    "live_output": true,
+    "show_progress": true,
+    "save_logs": true
+  }
+}

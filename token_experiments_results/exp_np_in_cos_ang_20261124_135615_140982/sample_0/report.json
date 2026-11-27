@@ -1,0 +1,183 @@
+{
+  "status": "error",
+  "mode": "epde",
+  "recording_id": "data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4",
+  "segment_id": 0,
+  "robot_ids": [
+    0,
+    5,
+    13,
+    29,
+    34,
+    45,
+    46,
+    55,
+    68,
+    72,
+    75,
+    77
+  ],
+  "dt": 0.02,
+  "arena": {
+    "center": [
+      0.0,
+      0.0
+    ],
+    "radius": 18.565,
+    "radius_kind": "robot_centers",
+    "source": "manual",
+    "unit": "data_unit"
+  },
+  "arena_before_scaling": {
+    "center": [
+      0.0,
+      0.0
+    ],
+    "radius": 18.565,
+    "radius_kind": "robot_centers",
+    "source": "manual",
+    "unit": "data_unit"
+  },
+  "transform": {
+    "center": [
+      0.0,
+      0.0
+    ],
+    "scale": 1.0
+  },
+  "features": {
+    "velocity": false,
+    "contacts": true,
+    "walls": true,
+    "near_lag_steps": 2,
+    "far_lag_steps": 3,
+    "robot_diameter": 4.87,
+    "contact_factor": 1.1,
+    "wall_band_factor": 0.25,
+    "source": "raw",
+    "np_in": true,
+    "velocity_windows": [],
+    "revolution_displacement": false,
+    "angular_velocity_window": null
+  },
+  "angle_model": "measured",
+  "angle_models": [
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    }
+  ],
+  "velocity_intervals_seconds": [
+    0.04,
+    0.06
+  ],
+  "velocity_windows_seconds": {},
+  "np_in_propulsion_coefficients_ab": [
+    [
+      -0.2309010870413961,
+      0.14535343268483347
+    ],
+    [
+      0.7959901120060282,
+      2.181155530508867
+    ],
+    [
+      2.0706721183808883,
+      1.1414286981467074
+    ],
+    [
+      0.7366983415772467,
+      0.3126308177989537
+    ],
+    [
+      3.320512706132853,
+      -0.8630973684965583
+    ],
+    [
+      4.4875473874761065,
+      2.351425933254901
+    ],
+    [
+      0.045169051621931244,
+      1.090747258622152
+    ],
+    [
+      1.9827707542583286,
+      3.0548683886332304
+    ],
+    [
+      2.778372673711062,
+      0.7501161816397279
+    ],
+    [
+      -2.3875015993888176,
+      5.217238496300673
+    ],
+    [
+      0.5205134575617756,
+      1.2569412015656067
+    ],
+    [
+      0.4821785366335383,
+      0.0020943557222952653
+    ]
+  ],
+  "project_geometry": true,
+  "train_interval": [
+    0.0,
+    34.18
+  ],
+  "python": "3.14.4",
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "torch": "2.14.1",
+    "epde": "1.2.18",
+    "TEDEouS": "0.4.11",
+    "optuna": "5.0.0"
+  },
+  "numerical_checks_enabled": true,
+  "separate_coordinates": false,
+  "evaluation_savgol": {
+    "window_length": 7,
+    "polyorder": 3
+  },
+  "evaluation_coordinate_scale": "original_recording_units",
+  "error": "Traceback (most recent call last):\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_segment_worker.py\", line 21, in main\n    report=run_experiment(config,diagnostic=task['diagnostic'],recording=record)\n  File \"/home/fill/Python-projects/NIR/swarm_experiment.py\", line 303, in run_experiment\n    rows = run_swarm_jobs(jobs, config['max_workers'], **config.get('logging', {}))\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py\", line 119, in run_swarm_jobs\n    rows = run_streaming_jobs(jobs, _run_one, max_workers=max_workers, live_output=live_output,\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                              show_progress=show_progress, description='Роботы', unit='робот')\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py\", line 88, in run_streaming_jobs\n    raise first_error\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py\", line 75, in run_streaming_jobs\n    results[i] = future.result()\n                 ~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/concurrent/futures/_base.py\", line 443, in result\n    return self.__get_result()\n           ~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/concurrent/futures/_base.py\", line 395, in __get_result\n    raise self._exception\n  File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 86, in run\n    result = ctx.run(self.task)\n  File \"/usr/lib/python3.14/concurrent/futures/thread.py\", line 73, in run\n    return fn(*args, **kwargs)\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py\", line 112, in _run_one\n    raise RuntimeError(f\"{label}: {reason}; папка {folder}\")\nRuntimeError: Робот 13: код возврата 1; папка /home/fill/Python-projects/NIR/token_experiments_results/exp_np_in_cos_ang_20261124_135615_140982/sample_0/jobs/segment_0_robot_13\n",
+  "sample_id": 0,
+  "duration_seconds": 262.51,
+  "returncode": 1
+}

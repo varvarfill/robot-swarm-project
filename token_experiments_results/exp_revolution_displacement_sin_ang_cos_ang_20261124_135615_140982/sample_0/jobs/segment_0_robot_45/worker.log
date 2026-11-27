@@ -1,0 +1,44 @@
+Запись data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4, сегмент 0, робот 45
+Модель угла: {'mode': 'measured'}
+Дополнительные токены: ['push_x', 'push_y', 'wall_x', 'wall_y', 'rev_dx', 'rev_dy']
+[32m[I 2026-11-24 14:18:10,013][0m A new study created in memory with name: no-name-5c9a0fcc-478e-4209-a7d3-57a4e1dd607d[0m
+Trial 0: робот 45, epochs=15, оси=('x', 'y'), population=12, terms=7; обработка={'smoothing_mode': 'external', 'smoothing': 'savgol', 'derivative_method': 'savgol', 'window_length': 7, 'polyorder': 3, 'boundary': 7, 'coordinate_smoothing': True}
+Set self._mem_for_cache as 15
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x7e510ce49940>
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x7e510ce49940>
+Set domain <epde.structure.domain.Domain object at 0x7e510ce6c1a0> with inner shape of [1399]
+
+Поиск уравнений:   0%|          | 0/15 [00:00<?, ?эпоха/s]/home/fill/Python-projects/NIR/EPDE/epde/optimizers/strategy.py:49: UserWarning: The tests of the strategy integrity are suppressed: valuable blocks of EA may go missing and that will not be noticed
+  warn('The tests of the strategy integrity are suppressed: valuable blocks of EA may go missing and that will not be noticed')
+
+Поиск уравнений:   7%|▋         | 1/15 [00:01<00:21,  1.54s/эпоха]
+Поиск уравнений:  13%|█▎        | 2/15 [00:02<00:17,  1.33s/эпоха]
+Поиск уравнений:  20%|██        | 3/15 [00:03<00:14,  1.20s/эпоха]
+Поиск уравнений:  27%|██▋       | 4/15 [00:04<00:12,  1.15s/эпоха]
+Поиск уравнений:  33%|███▎      | 5/15 [00:06<00:11,  1.19s/эпоха]
+Поиск уравнений:  40%|████      | 6/15 [00:07<00:11,  1.24s/эпоха]
+Поиск уравнений:  47%|████▋     | 7/15 [00:08<00:10,  1.28s/эпоха]
+Поиск уравнений:  53%|█████▎    | 8/15 [00:09<00:08,  1.21s/эпоха]
+Поиск уравнений:  60%|██████    | 9/15 [00:11<00:07,  1.19s/эпоха]
+Поиск уравнений:  67%|██████▋   | 10/15 [00:12<00:05,  1.20s/эпоха]
+Поиск уравнений:  73%|███████▎  | 11/15 [00:13<00:04,  1.20s/эпоха]
+Поиск уравнений:  80%|████████  | 12/15 [00:14<00:03,  1.23s/эпоха]
+Поиск уравнений:  87%|████████▋ | 13/15 [00:15<00:02,  1.19s/эпоха]
+Поиск уравнений:  93%|█████████▎| 14/15 [00:16<00:01,  1.15s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:18<00:00,  1.21s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:18<00:00,  1.22s/эпоха]
+ 1. valid=True, score=0.50083, vNRMSE=0.50083, complexity=15, cond_max=1; OK
+      2.544957137332489 * y{power: 1.0} * sin_ang{power: 1.0} + -4.625371839766544 * y{power: 1.0} * cos_ang{power: 1.0} + 0.0 = x{power: 1.0} * dx/dx0{power: 1.0}
+      4.554380055211746 * sin_ang{power: 1.0} + 2.1824909060799342 * cos_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0}
+ 2. valid=True, score=0.80086, vNRMSE=0.80086, complexity=22, cond_max=1.43; OK
+      -1.1502727419279113 * rev_dy{power: 1.0} * dy/dx0{power: 1.0} + 6.422859987717492 * cos_ang{power: 1.0} * rev_dy{power: 1.0} + 4.468254862015863 * rev_dy{power: 1.0} + 0.0 = dx/dx0{power: 1.0} * x{power: 1.0}
+      -4.280105041778718 * sin_ang{power: 1.0} * x{power: 1.0} + -2.1197535659767595 * cos_ang{power: 1.0} * x{power: 1.0} + 0.0 = y{power: 1.0} * dy/dx0{power: 1.0}
+ 3. valid=False, score=inf, vNRMSE=inf, complexity=0, cond_max=inf; Почти нулевая строка матрицы M
+      2.8612744114152218 * wall_y{power: 1.0} * sin_ang{power: 1.0} + 2.809109080503767 * wall_y{power: 1.0} + 0.0 = wall_x{power: 1.0} * dx/dx0{power: 1.0}
+      -7.5740587887517075 * sin_ang{power: 1.0} * wall_x{power: 1.0} + 0.0 = dy/dx0{power: 1.0}
+Trial 0 завершён: TRAIN score=0.500829
+[32m[I 2026-11-24 14:18:29,403][0m Trial 0 finished with value: 0.5008293518370841 and parameters: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}. Best is trial 0 with value: 0.5008293518370841.[0m
+ЛУЧШИЕ ПАРАМЕТРЫ: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}
+ЛУЧШИЙ TRAIN SCORE: 0.5008293518370841
+2.544957137332489 * y{power: 1.0} * sin_ang{power: 1.0} + -4.625371839766544 * y{power: 1.0} * cos_ang{power: 1.0} + 0.0 = x{power: 1.0} * dx/dx0{power: 1.0}
+4.554380055211746 * sin_ang{power: 1.0} + 2.1824909060799342 * cos_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0}

@@ -1,0 +1,44 @@
+Запись data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4, сегмент 0, робот 72
+Модель угла: {'mode': 'measured'}
+Дополнительные токены: ['vel_lag_x', 'vel_lag_y', 'push_x', 'push_y', 'wall_x', 'wall_y', 'np_in_x', 'np_in_y', 'rev_dx', 'rev_dy']
+[32m[I 2026-11-24 15:35:23,330][0m A new study created in memory with name: no-name-72fff52c-70b5-4a90-b093-52904744997e[0m
+Trial 0: робот 72, epochs=15, оси=('x', 'y'), population=12, terms=7; обработка={'smoothing_mode': 'external', 'smoothing': 'savgol', 'derivative_method': 'savgol', 'window_length': 7, 'polyorder': 3, 'boundary': 7, 'coordinate_smoothing': True}
+Set self._mem_for_cache as 15
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x7b999e665940>
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x7b999e665940>
+Set domain <epde.structure.domain.Domain object at 0x7b999e6881a0> with inner shape of [1399]
+
+Поиск уравнений:   0%|          | 0/15 [00:00<?, ?эпоха/s]/home/fill/Python-projects/NIR/EPDE/epde/optimizers/strategy.py:49: UserWarning: The tests of the strategy integrity are suppressed: valuable blocks of EA may go missing and that will not be noticed
+  warn('The tests of the strategy integrity are suppressed: valuable blocks of EA may go missing and that will not be noticed')
+
+Поиск уравнений:   7%|▋         | 1/15 [00:01<00:18,  1.34s/эпоха]
+Поиск уравнений:  13%|█▎        | 2/15 [00:02<00:13,  1.05s/эпоха]
+Поиск уравнений:  20%|██        | 3/15 [00:03<00:12,  1.05s/эпоха]
+Поиск уравнений:  27%|██▋       | 4/15 [00:04<00:11,  1.03s/эпоха]
+Поиск уравнений:  33%|███▎      | 5/15 [00:05<00:10,  1.03s/эпоха]
+Поиск уравнений:  40%|████      | 6/15 [00:06<00:09,  1.03s/эпоха]
+Поиск уравнений:  47%|████▋     | 7/15 [00:07<00:08,  1.07s/эпоха]
+Поиск уравнений:  53%|█████▎    | 8/15 [00:08<00:07,  1.05s/эпоха]
+Поиск уравнений:  60%|██████    | 9/15 [00:09<00:06,  1.05s/эпоха]
+Поиск уравнений:  67%|██████▋   | 10/15 [00:10<00:05,  1.11s/эпоха]
+Поиск уравнений:  73%|███████▎  | 11/15 [00:11<00:04,  1.05s/эпоха]
+Поиск уравнений:  80%|████████  | 12/15 [00:12<00:03,  1.04s/эпоха]
+Поиск уравнений:  87%|████████▋ | 13/15 [00:13<00:02,  1.05s/эпоха]
+Поиск уравнений:  93%|█████████▎| 14/15 [00:14<00:01,  1.09s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:15<00:00,  1.07s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:15<00:00,  1.06s/эпоха]
+ 1. valid=True, score=0.74011, vNRMSE=0.74011, complexity=8, cond_max=1; OK
+      3.6009037003228483 * vel_lag_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0} * x{power: 1.0}
+      0.1227702328361197 * vel_lag_y{power: 1.0} * x{power: 1.0} + 0.0 = dy/dx0{power: 1.0}
+ 2. valid=True, score=0.81021, vNRMSE=0.81021, complexity=21, cond_max=1; OK
+      -5.382097150792115 * sin_ang{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+      -0.06084086933908186 * push_y{power: 1.0} * t{power: 1.0} + -0.058719046316681116 * t{power: 1.0} + 0.19363757665928177 * vel_lag_y{power: 1.0} * sin_ang{power: 1.0} + 0.28587542542678396 * x{power: 1.0} * wall_y{power: 1.0} + 0.8655557478577497 = dy/dx0{power: 1.0}
+ 3. valid=True, score=0.9516, vNRMSE=0.9516, complexity=22, cond_max=1; OK
+      -0.01908512686096006 * vel_lag_y{power: 1.0} * x{power: 1.0} + 0.6211814005085713 * rev_dy{power: 1.0} + 0.09169809047757797 * push_y{power: 1.0} * t{power: 1.0} + -0.025991245558375255 * y{power: 1.0} * x{power: 1.0} + -1.5359770137082633 = dx/dx0{power: 1.0}
+      0.9748844589552133 * x{power: 1.0} + -4.879547905559837 = dy/dx0{power: 1.0}
+Trial 0 завершён: TRAIN score=0.740112
+[32m[I 2026-11-24 15:35:40,389][0m Trial 0 finished with value: 0.74011236026415 and parameters: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}. Best is trial 0 with value: 0.74011236026415.[0m
+ЛУЧШИЕ ПАРАМЕТРЫ: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}
+ЛУЧШИЙ TRAIN SCORE: 0.74011236026415
+3.6009037003228483 * vel_lag_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0} * x{power: 1.0}
+0.1227702328361197 * vel_lag_y{power: 1.0} * x{power: 1.0} + 0.0 = dy/dx0{power: 1.0}

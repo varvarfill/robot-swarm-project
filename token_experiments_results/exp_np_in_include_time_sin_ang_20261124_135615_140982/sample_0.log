@@ -1,0 +1,24 @@
+Запуск сегмента 0: PID=3551999
+Начинается поиск: 12 роботов, сегмент 0
+
+Роботы:   0%|          | 0/12 [00:00<?, ?робот/s]
+Роботы:   0%|          | 0/12 [00:29<?, ?робот/s]
+Traceback (most recent call last):
+  File [35m"<frozen runpy>"[0m, line [35m198[0m, in [35m_run_module_as_main[0m
+  File [35m"<frozen runpy>"[0m, line [35m88[0m, in [35m_run_code[0m
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_segment_worker.py"[0m, line [35m38[0m, in [35m<module>[0m
+    sys.exit([31mmain[0m[1;31m()[0m)
+             [31m~~~~[0m[1;31m^^[0m
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_segment_worker.py"[0m, line [35m21[0m, in [35mmain[0m
+    report=run_experiment(config,diagnostic=task['diagnostic'],recording=record)
+  File [35m"/home/fill/Python-projects/NIR/swarm_experiment.py"[0m, line [35m303[0m, in [35mrun_experiment[0m
+    rows = run_swarm_jobs(jobs, config['max_workers'], **config.get('logging', {}))
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py"[0m, line [35m119[0m, in [35mrun_swarm_jobs[0m
+    rows = [31mrun_streaming_jobs[0m[1;31m(jobs, _run_one, max_workers=max_workers, live_output=live_output,[0m
+           [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+                              [1;31mshow_progress=show_progress, description='Роботы', unit='робот')[0m
+                              [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py"[0m, line [35m82[0m, in [35mrun_streaming_jobs[0m
+    [31mtime.sleep[0m[1;31m(.1)[0m
+    [31m~~~~~~~~~~[0m[1;31m^^^^[0m
+[1;35mKeyboardInterrupt[0m

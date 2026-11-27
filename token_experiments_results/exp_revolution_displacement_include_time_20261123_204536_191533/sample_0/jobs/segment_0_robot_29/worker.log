@@ -1,0 +1,112 @@
+Запись data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4, сегмент 0, робот 29
+Модель угла: {'mode': 'measured'}
+Дополнительные токены: ['push_x', 'push_y', 'wall_x', 'wall_y', 'rev_dx', 'rev_dy']
+[32m[I 2026-11-23 21:50:25,539][0m A new study created in memory with name: no-name-06c7b784-0eba-41ca-b276-94c9c3e31690[0m
+Trial 0: робот 29, epochs=15, оси=('x', 'y'), population=12, terms=7; обработка={'smoothing_mode': 'external', 'smoothing': 'savgol', 'derivative_method': 'savgol', 'window_length': 7, 'polyorder': 3, 'boundary': 7, 'coordinate_smoothing': True}
+Set self._mem_for_cache as 15
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x708428c61940>
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x708428c61940>
+Set domain <epde.structure.domain.Domain object at 0x708428a541a0> with inner shape of [1399]
+
+Поиск уравнений:   0%|          | 0/15 [00:00<?, ?эпоха/s]/home/fill/Python-projects/NIR/EPDE/epde/optimizers/strategy.py:49: UserWarning: The tests of the strategy integrity are suppressed: valuable blocks of EA may go missing and that will not be noticed
+  warn('The tests of the strategy integrity are suppressed: valuable blocks of EA may go missing and that will not be noticed')
+
+Поиск уравнений:   7%|▋         | 1/15 [00:01<00:22,  1.58s/эпоха]
+Поиск уравнений:  13%|█▎        | 2/15 [00:03<00:19,  1.50s/эпоха]
+Поиск уравнений:  20%|██        | 3/15 [00:04<00:17,  1.43s/эпоха]
+Поиск уравнений:  27%|██▋       | 4/15 [00:05<00:16,  1.49s/эпоха]
+Поиск уравнений:  33%|███▎      | 5/15 [00:07<00:14,  1.45s/эпоха]
+Поиск уравнений:  40%|████      | 6/15 [00:08<00:12,  1.40s/эпоха]
+Поиск уравнений:  47%|████▋     | 7/15 [00:10<00:11,  1.41s/эпоха]
+Поиск уравнений:  53%|█████▎    | 8/15 [00:11<00:10,  1.46s/эпоха]
+Поиск уравнений:  60%|██████    | 9/15 [00:13<00:08,  1.49s/эпоха]
+Поиск уравнений:  67%|██████▋   | 10/15 [00:14<00:07,  1.49s/эпоха]
+Поиск уравнений:  73%|███████▎  | 11/15 [00:16<00:06,  1.54s/эпоха]
+Поиск уравнений:  80%|████████  | 12/15 [00:17<00:04,  1.51s/эпоха]
+Поиск уравнений:  87%|████████▋ | 13/15 [00:19<00:03,  1.57s/эпоха]
+Поиск уравнений:  93%|█████████▎| 14/15 [00:21<00:01,  1.70s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:23<00:00,  1.67s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:23<00:00,  1.54s/эпоха]
+ 1. valid=True, score=0.9859, vNRMSE=0.9859, complexity=12, cond_max=1; OK
+      -1.654711990857239 * rev_dx{power: 1.0} + -4.17831064534795 * push_y{power: 1.0} + 0.0 = y{power: 1.0} * dx/dx0{power: 1.0}
+      0.5213978920869502 * push_x{power: 1.0} + 0.0 = dy/dx0{power: 1.0} * x{power: 1.0}
+ 2. valid=True, score=0.99049, vNRMSE=0.99049, complexity=23, cond_max=1; OK
+      -0.001413911526444199 * y{power: 1.0} * t{power: 1.0} + 0.0065069951238874435 * t{power: 1.0} * rev_dy{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+      1.600055188244426 * y{power: 1.0} + 2.1552908401175928 * x{power: 1.0} * push_y{power: 1.0} + 2.7970580721877107 * x{power: 1.0} + -0.7046145444298021 * rev_dx{power: 1.0} * x{power: 1.0} + 0.0 = t{power: 1.0} * dy/dx0{power: 1.0}
+ 3. valid=True, score=0.99097, vNRMSE=0.99097, complexity=16, cond_max=1; OK
+      0.02106737916063104 * t{power: 1.0} + 2.4792769666706724 * push_y{power: 1.0} + 0.0510655106471509 * rev_dx{power: 1.0} * t{power: 1.0} + 0.0 = x{power: 1.0} * dx/dx0{power: 1.0}
+      0.02037283510513117 * t{power: 1.0} * push_x{power: 1.0} + 0.0 = x{power: 1.0} * dy/dx0{power: 1.0}
+Trial 0 завершён: TRAIN score=0.985903
+[32m[I 2026-11-23 21:50:49,902][0m Trial 0 finished with value: 0.9859032280882256 and parameters: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}. Best is trial 0 with value: 0.9859032280882256.[0m
+Trial 1: робот 29, epochs=15, оси=('x', 'y'), population=12, terms=7; обработка={'smoothing_mode': 'external', 'smoothing': 'savgol', 'derivative_method': 'savgol', 'window_length': 7, 'polyorder': 3, 'boundary': 7, 'coordinate_smoothing': True}
+Set self._mem_for_cache as 15
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x708428baae90>
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x708428baae90>
+Set domain <epde.structure.domain.Domain object at 0x708423c125d0> with inner shape of [1399]
+
+Поиск уравнений:   0%|          | 0/15 [00:00<?, ?эпоха/s]
+Поиск уравнений:   7%|▋         | 1/15 [00:01<00:27,  1.95s/эпоха]
+Поиск уравнений:  13%|█▎        | 2/15 [00:03<00:25,  1.98s/эпоха]
+Поиск уравнений:  20%|██        | 3/15 [00:06<00:27,  2.30s/эпоха]
+Поиск уравнений:  27%|██▋       | 4/15 [00:08<00:24,  2.27s/эпоха]
+Поиск уравнений:  33%|███▎      | 5/15 [00:10<00:21,  2.18s/эпоха]
+Поиск уравнений:  40%|████      | 6/15 [00:13<00:20,  2.30s/эпоха]
+Поиск уравнений:  47%|████▋     | 7/15 [00:15<00:18,  2.30s/эпоха]
+Поиск уравнений:  53%|█████▎    | 8/15 [00:17<00:15,  2.25s/эпоха]
+Поиск уравнений:  60%|██████    | 9/15 [00:20<00:13,  2.22s/эпоха]
+Поиск уравнений:  67%|██████▋   | 10/15 [00:22<00:11,  2.30s/эпоха]
+Поиск уравнений:  73%|███████▎  | 11/15 [00:24<00:09,  2.30s/эпоха]
+Поиск уравнений:  80%|████████  | 12/15 [00:27<00:07,  2.55s/эпоха]
+Поиск уравнений:  87%|████████▋ | 13/15 [00:30<00:04,  2.45s/эпоха]
+Поиск уравнений:  93%|█████████▎| 14/15 [00:32<00:02,  2.44s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:34<00:00,  2.42s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:34<00:00,  2.33s/эпоха]
+ 1. valid=True, score=0.9825, vNRMSE=0.9825, complexity=23, cond_max=1; OK
+      0.07417613786942924 * t{power: 1.0} * rev_dy{power: 1.0} + -1.5367318817408158 * rev_dy{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+      0.6868912904542166 * push_y{power: 1.0} + 0.0031924993342926197 * y{power: 1.0} * t{power: 1.0} + 0.3665494575408088 * x{power: 1.0} + -0.07018583520556287 * rev_dx{power: 1.0} * x{power: 1.0} + -0.8038222007828784 = dy/dx0{power: 1.0}
+ 2. valid=True, score=0.98589, vNRMSE=0.98589, complexity=15, cond_max=1.01; OK
+      -0.080602230756311 * t{power: 1.0} * rev_dx{power: 1.0} + -1.9400918939882392 * x{power: 1.0} * push_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0} * y{power: 1.0}
+      -0.0010649623703528307 * x{power: 1.0} * dx/dx0{power: 1.0} + 0.0 = dy/dx0{power: 1.0}
+ 3. valid=True, score=0.98675, vNRMSE=0.98675, complexity=26, cond_max=1; OK
+      -1.8066997895944543 * y{power: 1.0} + 0.015415214673487257 * rev_dy{power: 1.0} * t{power: 1.0} + 0.4189677110239053 * y{power: 1.0} * x{power: 1.0} + 2.180820472969101 * x{power: 1.0} + -0.18987345768804234 * push_x{power: 1.0} * y{power: 1.0} + -9.180768300203031 = dx/dx0{power: 1.0}
+      -0.0009076325787902311 * t{power: 1.0} * rev_dy{power: 1.0} + 0.0 = dy/dx0{power: 1.0} * x{power: 1.0}
+Trial 1 завершён: TRAIN score=0.982503
+[32m[I 2026-11-23 21:51:25,283][0m Trial 1 finished with value: 0.982503471373432 and parameters: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}. Best is trial 1 with value: 0.982503471373432.[0m
+Trial 2: робот 29, epochs=15, оси=('x', 'y'), population=12, terms=7; обработка={'smoothing_mode': 'external', 'smoothing': 'savgol', 'derivative_method': 'savgol', 'window_length': 7, 'polyorder': 3, 'boundary': 7, 'coordinate_smoothing': True}
+Set self._mem_for_cache as 15
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x708428ba9e50>
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x708428ba9e50>
+Set domain <epde.structure.domain.Domain object at 0x708423acc190> with inner shape of [1399]
+
+Поиск уравнений:   0%|          | 0/15 [00:00<?, ?эпоха/s]
+Поиск уравнений:   7%|▋         | 1/15 [00:02<00:41,  2.96s/эпоха]
+Поиск уравнений:  13%|█▎        | 2/15 [00:05<00:33,  2.61s/эпоха]
+Поиск уравнений:  20%|██        | 3/15 [00:07<00:29,  2.46s/эпоха]
+Поиск уравнений:  27%|██▋       | 4/15 [00:10<00:27,  2.48s/эпоха]
+Поиск уравнений:  33%|███▎      | 5/15 [00:12<00:23,  2.39s/эпоха]
+Поиск уравнений:  40%|████      | 6/15 [00:14<00:21,  2.39s/эпоха]
+Поиск уравнений:  47%|████▋     | 7/15 [00:17<00:19,  2.43s/эпоха]
+Поиск уравнений:  53%|█████▎    | 8/15 [00:19<00:16,  2.42s/эпоха]
+Поиск уравнений:  60%|██████    | 9/15 [00:22<00:14,  2.49s/эпоха]
+Поиск уравнений:  67%|██████▋   | 10/15 [00:24<00:12,  2.42s/эпоха]
+Поиск уравнений:  73%|███████▎  | 11/15 [00:26<00:09,  2.35s/эпоха]
+Поиск уравнений:  80%|████████  | 12/15 [00:29<00:07,  2.35s/эпоха]
+Поиск уравнений:  87%|████████▋ | 13/15 [00:31<00:04,  2.31s/эпоха]
+Поиск уравнений:  93%|█████████▎| 14/15 [00:33<00:02,  2.21s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:35<00:00,  2.13s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:35<00:00,  2.35s/эпоха]
+ 1. valid=True, score=0.98534, vNRMSE=0.98534, complexity=11, cond_max=1; OK
+      0.31850616626722783 * rev_dx{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+      -6.307829478772221 * push_y{power: 1.0} + -1.3689425014032646 * push_y{power: 1.0} * y{power: 1.0} + 0.0 = dy/dx0{power: 1.0}
+ 2. valid=True, score=0.99238, vNRMSE=0.99238, complexity=9, cond_max=1; OK
+      0.197623881491477 * push_x{power: 1.0} * t{power: 1.0} + 0.0 = x{power: 1.0} * dx/dx0{power: 1.0}
+      -0.05851238140343304 * rev_dx{power: 1.0} + 0.0 = dy/dx0{power: 1.0}
+ 3. valid=True, score=0.99395, vNRMSE=0.99395, complexity=14, cond_max=1; OK
+      -0.24083868537671863 * y{power: 1.0} * push_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+      -0.06727510995908695 * x{power: 1.0} * rev_dx{power: 1.0} + 0.9959507828830515 * push_y{power: 1.0} * dy/dx0{power: 1.0} + 0.0 = dy/dx0{power: 1.0} * x{power: 1.0}
+Trial 2 завершён: TRAIN score=0.985345
+[32m[I 2026-11-23 21:52:00,776][0m Trial 2 finished with value: 0.9853447906264088 and parameters: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}. Best is trial 1 with value: 0.982503471373432.[0m
+ЛУЧШИЕ ПАРАМЕТРЫ: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}
+ЛУЧШИЙ TRAIN SCORE: 0.982503471373432
+0.07417613786942924 * t{power: 1.0} * rev_dy{power: 1.0} + -1.5367318817408158 * rev_dy{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+0.6868912904542166 * push_y{power: 1.0} + 0.0031924993342926197 * y{power: 1.0} * t{power: 1.0} + 0.3665494575408088 * x{power: 1.0} + -0.07018583520556287 * rev_dx{power: 1.0} * x{power: 1.0} + -0.8038222007828784 = dy/dx0{power: 1.0}

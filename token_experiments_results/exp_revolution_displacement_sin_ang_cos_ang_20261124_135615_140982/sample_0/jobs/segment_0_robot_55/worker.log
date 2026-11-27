@@ -1,0 +1,44 @@
+Запись data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4, сегмент 0, робот 55
+Модель угла: {'mode': 'measured'}
+Дополнительные токены: ['push_x', 'push_y', 'wall_x', 'wall_y', 'rev_dx', 'rev_dy']
+[32m[I 2026-11-24 14:18:33,371][0m A new study created in memory with name: no-name-494bd814-5017-4e48-a3ad-de84156c6481[0m
+Trial 0: робот 55, epochs=15, оси=('x', 'y'), population=12, terms=7; обработка={'smoothing_mode': 'external', 'smoothing': 'savgol', 'derivative_method': 'savgol', 'window_length': 7, 'polyorder': 3, 'boundary': 7, 'coordinate_smoothing': True}
+Set self._mem_for_cache as 15
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x7324e0275940>
+setting builder with <epde.optimizers.builder.StrategyBuilder object at 0x7324e0275940>
+Set domain <epde.structure.domain.Domain object at 0x7324e006c1a0> with inner shape of [1399]
+
+Поиск уравнений:   0%|          | 0/15 [00:00<?, ?эпоха/s]/home/fill/Python-projects/NIR/EPDE/epde/optimizers/strategy.py:49: UserWarning: The tests of the strategy integrity are suppressed: valuable blocks of EA may go missing and that will not be noticed
+  warn('The tests of the strategy integrity are suppressed: valuable blocks of EA may go missing and that will not be noticed')
+
+Поиск уравнений:   7%|▋         | 1/15 [00:01<00:17,  1.22s/эпоха]
+Поиск уравнений:  13%|█▎        | 2/15 [00:02<00:15,  1.20s/эпоха]
+Поиск уравнений:  20%|██        | 3/15 [00:03<00:14,  1.17s/эпоха]
+Поиск уравнений:  27%|██▋       | 4/15 [00:04<00:12,  1.18s/эпоха]
+Поиск уравнений:  33%|███▎      | 5/15 [00:05<00:11,  1.19s/эпоха]
+Поиск уравнений:  40%|████      | 6/15 [00:07<00:10,  1.17s/эпоха]
+Поиск уравнений:  47%|████▋     | 7/15 [00:08<00:09,  1.17s/эпоха]
+Поиск уравнений:  53%|█████▎    | 8/15 [00:09<00:08,  1.15s/эпоха]
+Поиск уравнений:  60%|██████    | 9/15 [00:10<00:06,  1.14s/эпоха]
+Поиск уравнений:  67%|██████▋   | 10/15 [00:11<00:05,  1.14s/эпоха]
+Поиск уравнений:  73%|███████▎  | 11/15 [00:12<00:04,  1.17s/эпоха]
+Поиск уравнений:  80%|████████  | 12/15 [00:14<00:03,  1.22s/эпоха]
+Поиск уравнений:  87%|████████▋ | 13/15 [00:15<00:02,  1.15s/эпоха]
+Поиск уравнений:  93%|█████████▎| 14/15 [00:16<00:01,  1.21s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:17<00:00,  1.20s/эпоха]
+Поиск уравнений: 100%|██████████| 15/15 [00:17<00:00,  1.18s/эпоха]
+ 1. valid=True, score=0.51773, vNRMSE=0.51773, complexity=14, cond_max=1; OK
+      0.1847249968934693 * sin_ang{power: 1.0} * x{power: 1.0} + 1.9235927176148384 * cos_ang{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+      -0.5334808571670511 * y{power: 1.0} * cos_ang{power: 1.0} + 1.7789462722462392 * sin_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0}
+ 2. valid=True, score=0.81076, vNRMSE=0.81076, complexity=13, cond_max=1; OK
+      -4.34725108264197 * cos_ang{power: 1.0} * push_x{power: 1.0} + 2.780882432352149 * push_y{power: 1.0} + 0.02339514885687177 * x{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+      3.1740283941536207 * cos_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0}
+ 3. valid=True, score=0.84415, vNRMSE=0.84415, complexity=16, cond_max=1; OK
+      -1.8601969493649249 * x{power: 1.0} + 0.9850951345937699 * rev_dx{power: 1.0} + 4.861136512012372 * cos_ang{power: 1.0} + -28.31298199160349 = dx/dx0{power: 1.0}
+      48.606165227109436 * push_x{power: 1.0} * cos_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0} * x{power: 1.0}
+Trial 0 завершён: TRAIN score=0.517727
+[32m[I 2026-11-24 14:18:52,169][0m Trial 0 finished with value: 0.5177271483587036 and parameters: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}. Best is trial 0 with value: 0.5177271483587036.[0m
+ЛУЧШИЕ ПАРАМЕТРЫ: {'smoothing_mode': 'external', 'smoothing': 'savgol', 'smooth_window': 7, 'smooth_polyorder': 3, 'population_size': 12}
+ЛУЧШИЙ TRAIN SCORE: 0.5177271483587036
+0.1847249968934693 * sin_ang{power: 1.0} * x{power: 1.0} + 1.9235927176148384 * cos_ang{power: 1.0} + 0.0 = dx/dx0{power: 1.0}
+-0.5334808571670511 * y{power: 1.0} * cos_ang{power: 1.0} + 1.7789462722462392 * sin_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0}

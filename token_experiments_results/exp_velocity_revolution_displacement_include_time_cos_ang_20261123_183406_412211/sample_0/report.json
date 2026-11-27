@@ -1,0 +1,138 @@
+{
+  "status": "error",
+  "mode": "epde",
+  "recording_id": "data_N=12_[N=[1,30]_PWM_20_ccw_cw_D_40cm_exp_1].MP4",
+  "segment_id": 0,
+  "robot_ids": [
+    0,
+    5,
+    13,
+    29,
+    34,
+    45,
+    46,
+    55,
+    68,
+    72,
+    75,
+    77
+  ],
+  "dt": 0.02,
+  "arena": {
+    "center": [
+      0.0,
+      0.0
+    ],
+    "radius": 18.565,
+    "radius_kind": "robot_centers",
+    "source": "manual",
+    "unit": "data_unit"
+  },
+  "arena_before_scaling": {
+    "center": [
+      0.0,
+      0.0
+    ],
+    "radius": 18.565,
+    "radius_kind": "robot_centers",
+    "source": "manual",
+    "unit": "data_unit"
+  },
+  "transform": {
+    "center": [
+      0.0,
+      0.0
+    ],
+    "scale": 1.0
+  },
+  "features": {
+    "velocity": true,
+    "contacts": true,
+    "walls": true,
+    "near_lag_steps": 2,
+    "far_lag_steps": 3,
+    "robot_diameter": 4.87,
+    "contact_factor": 1.1,
+    "wall_band_factor": 0.25,
+    "source": "raw",
+    "np_in": false,
+    "velocity_windows": [],
+    "revolution_displacement": true,
+    "angular_velocity_window": null
+  },
+  "angle_model": "measured",
+  "angle_models": [
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    },
+    {
+      "mode": "measured"
+    }
+  ],
+  "velocity_intervals_seconds": [
+    0.04,
+    0.06
+  ],
+  "velocity_windows_seconds": {
+    "vel_lag": [
+      0.04,
+      0.06
+    ]
+  },
+  "np_in_propulsion_coefficients_ab": null,
+  "project_geometry": true,
+  "train_interval": [
+    5.94,
+    34.18
+  ],
+  "python": "3.14.4",
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "torch": "2.14.1",
+    "epde": "1.2.18",
+    "TEDEouS": "0.4.11",
+    "optuna": "5.0.0"
+  },
+  "numerical_checks_enabled": true,
+  "separate_coordinates": false,
+  "evaluation_savgol": {
+    "window_length": 7,
+    "polyorder": 3
+  },
+  "evaluation_coordinate_scale": "original_recording_units",
+  "error": "Traceback (most recent call last):\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py\", line 69, in run_streaming_jobs\n    drain()\n    ~~~~~^^\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py\", line 64, in drain\n    print(f'[{label}] {line}', flush=True)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nBrokenPipeError: [Errno 32] Broken pipe\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_segment_worker.py\", line 21, in main\n    report=run_experiment(config,diagnostic=task['diagnostic'],recording=record)\n  File \"/home/fill/Python-projects/NIR/swarm_experiment.py\", line 303, in run_experiment\n    rows = run_swarm_jobs(jobs, config['max_workers'], **config.get('logging', {}))\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py\", line 119, in run_swarm_jobs\n    rows = run_streaming_jobs(jobs, _run_one, max_workers=max_workers, live_output=live_output,\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                              show_progress=show_progress, description='Роботы', unit='робот')\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/fill/Python-projects/NIR/parallel/swarm_parallel.py\", line 86, in run_streaming_jobs\n    progress.close()\n    ~~~~~~~~~~~~~~^^\n  File \"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/tqdm/std.py\", line 1309, in close\n    self.display(pos=0)\n    ~~~~~~~~~~~~^^^^^^^\n  File \"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/tqdm/std.py\", line 1502, in display\n    self.sp(self.__str__() if msg is None else msg)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/tqdm/std.py\", line 457, in print_status\n    fp_write('\\r' + s + (' ' * max(last_len[0] - len_s, 0)))\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/tqdm/std.py\", line 450, in fp_write\n    fp.write(str(s))\n    ~~~~~~~~^^^^^^^^\n  File \"/home/fill/Python-projects/NIR/.venv/lib/python3.14/site-packages/tqdm/utils.py\", line 179, in inner\n    return func(*args, **kwargs)\nBrokenPipeError: [Errno 32] Broken pipe\n",
+  "sample_id": 0,
+  "duration_seconds": 175.94
+}

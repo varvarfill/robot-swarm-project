@@ -1,0 +1,284 @@
+{
+  "robot_id": 13,
+  "trial": 1,
+  "axes": "xy",
+  "epochs": 15,
+  "candidates": [
+    {
+      "pareto_level": 0,
+      "candidate_in_level": 1,
+      "equations": [
+        "0.4391333212625976 * vel_lag_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+        "-0.8394969970829712 * vel_lag_y{power: 1.0} + 0.5488355798436997 * x{power: 1.0} * sin_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0} * y{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.8319771718894551,
+        0.8118677634206914,
+        1.1857009684810786,
+        41.32719740520216
+      ],
+      "selector": {
+        "rank": 2,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.9130452245461045,
+        "velocity_nrmse": 0.9130452245461045,
+        "complexity": 11,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 0,
+      "candidate_in_level": 2,
+      "equations": [
+        "-0.1273367308436336 * vel_lag_x{power: 1.0} * y{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+        "4.177546663527615 * push_x{power: 1.0} + 1.3682169991280837 * push_x{power: 1.0} * y{power: 1.0} + 0.0 = push_y{power: 1.0} * dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.8423654577975379,
+        0.8677787730508926,
+        0.36196566791266493,
+        0.05024677995482516
+      ],
+      "selector": {
+        "rank": 10,
+        "valid": false,
+        "reason": "Почти нулевая строка матрицы M",
+        "score": null,
+        "velocity_nrmse": null,
+        "complexity": null,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 0,
+      "candidate_in_level": 3,
+      "equations": [
+        "0.4391333212625976 * vel_lag_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+        "2.0264874771288937 * sin_ang{power: 1.0} + 0.0 = dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.8319771718894551,
+        0.812347171265499,
+        1.1857009684810786,
+        2.0307015579915375
+      ],
+      "selector": {
+        "rank": 1,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.8274498894268185,
+        "velocity_nrmse": 0.8274498894268185,
+        "complexity": 6,
+        "selected": true
+      }
+    },
+    {
+      "pareto_level": 0,
+      "candidate_in_level": 4,
+      "equations": [
+        "0.04976726071398229 * rev_dx{power: 1.0} * dy/dx0{power: 1.0} + 0.1292433240125453 = rev_dy{power: 1.0} * dx/dx0{power: 1.0}",
+        "0.37830687830688114 * vel_lag_y{power: 1.0} + 0.0 = dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.9948674230661143,
+        0.8624426931700288,
+        679.3119054916511,
+        1.0054366474068503
+      ],
+      "selector": {
+        "rank": 11,
+        "valid": false,
+        "reason": "Строка M почти зануляется на рассматриваемом интервале",
+        "score": null,
+        "velocity_nrmse": null,
+        "complexity": null,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 1,
+      "candidate_in_level": 1,
+      "equations": [
+        "-0.051017731253261554 * vel_lag_y{power: 1.0} * y{power: 1.0} + -1.1645698730577205 * sin_ang{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+        "-4.234183745406072 * push_y{power: 1.0} * sin_ang{power: 1.0} + 0.0 = y{power: 1.0} * dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.9355254763943803,
+        0.9960505198186654,
+        8.565326830335984,
+        1.9490474692781352
+      ],
+      "selector": {
+        "rank": 5,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.9730515741810135,
+        "velocity_nrmse": 0.9730515741810135,
+        "complexity": 14,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 1,
+      "candidate_in_level": 2,
+      "equations": [
+        "-0.015277150293392553 * rev_dy{power: 1.0} * x{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+        "4.336277476057277 * dx/dx0{power: 1.0} * push_x{power: 1.0} + 0.0 = x{power: 1.0} * dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.9965086109634178,
+        0.9916658588573631,
+        233.8688945231215,
+        0.7012284670478588
+      ],
+      "selector": {
+        "rank": 9,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.9994960317908288,
+        "velocity_nrmse": 0.9994960317908288,
+        "complexity": 10,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 1,
+      "candidate_in_level": 3,
+      "equations": [
+        "0.4391333212625976 * vel_lag_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+        "0.27165331624745837 * rev_dy{power: 1.0} + 0.0 = dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.8319771718894551,
+        0.992671961266331,
+        1.1857009684810786,
+        12.076397121355305
+      ],
+      "selector": {
+        "rank": 3,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.9193695637714214,
+        "velocity_nrmse": 0.9193695637714214,
+        "complexity": 6,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 1,
+      "candidate_in_level": 4,
+      "equations": [
+        "0.40041736742174056 * rev_dy{power: 1.0} * sin_ang{power: 1.0} + 0.2251073347582666 * rev_dx{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+        "-0.327470873806595 * x{power: 1.0} + -2.747438144818814 = dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.9942215353818795,
+        0.9859849487713311,
+        31.233615828563227,
+        3.23595338745276
+      ],
+      "selector": {
+        "rank": 8,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.9846921450333951,
+        "velocity_nrmse": 0.9846921450333951,
+        "complexity": 13,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 2,
+      "candidate_in_level": 1,
+      "equations": [
+        "0.4391333212625976 * vel_lag_x{power: 1.0} + 0.0 = dx/dx0{power: 1.0}",
+        "0.01900324673981048 * vel_lag_x{power: 1.0} * sin_ang{power: 1.0} + -0.034377303963786424 * vel_lag_x{power: 1.0} + -0.019529692059706876 * dx/dx0{power: 1.0} * vel_lag_x{power: 1.0} + 0.0 = dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.8319771718894551,
+        0.999457951140452,
+        1.1857009684810786,
+        352.099857067225
+      ],
+      "selector": {
+        "rank": 4,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.920819694284839,
+        "velocity_nrmse": 0.920819694284839,
+        "complexity": 14,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 2,
+      "candidate_in_level": 2,
+      "equations": [
+        "0.5102250912142006 * y{power: 1.0} + 1.4294155035506968 = dx/dx0{power: 1.0}",
+        "0.373935282785136 * sin_ang{power: 1.0} * vel_lag_y{power: 1.0} + 0.051267090715715335 * x{power: 1.0} * rev_dy{power: 1.0} + 0.0 = dy/dx0{power: 1.0} * y{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.9584198406094007,
+        0.994647319052343,
+        13.462414799818422,
+        67.75954612385871
+      ],
+      "selector": {
+        "rank": 6,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.9779733101945265,
+        "velocity_nrmse": 0.9779733101945265,
+        "complexity": 14,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 2,
+      "candidate_in_level": 3,
+      "equations": [
+        "-1.4161616488205293 * vel_lag_x{power: 1.0} + 0.0 = y{power: 1.0} * dx/dx0{power: 1.0}",
+        "-0.07868227553699496 * sin_ang{power: 1.0} * push_y{power: 1.0} + 0.11456175361662606 * push_x{power: 1.0} + 0.0 = rev_dx{power: 1.0} * dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.8681301889611363,
+        0.9996580765047183,
+        7.001341621894274,
+        315.8978208934347
+      ],
+      "selector": {
+        "rank": 12,
+        "valid": false,
+        "reason": "Почти нулевая строка матрицы M",
+        "score": null,
+        "velocity_nrmse": null,
+        "complexity": null,
+        "selected": false
+      }
+    },
+    {
+      "pareto_level": 2,
+      "candidate_in_level": 4,
+      "equations": [
+        "-0.05018643317154973 * x{power: 1.0} * y{power: 1.0} + 3.10868966038453 * push_x{power: 1.0} + 1.0152220782833816 = dx/dx0{power: 1.0}",
+        "0.03458194736875909 * vel_lag_x{power: 1.0} + 0.01588518642521949 * vel_lag_y{power: 1.0} * dx/dx0{power: 1.0} + 0.023858734627305297 * vel_lag_x{power: 1.0} * y{power: 1.0} + 0.0 = dy/dx0{power: 1.0}"
+      ],
+      "epde_obj_fun": [
+        0.9570070565153277,
+        0.998950529107286,
+        21.585844895687345,
+        62.86834785650417
+      ],
+      "selector": {
+        "rank": 7,
+        "valid": true,
+        "reason": "OK",
+        "score": 0.98229455887969,
+        "velocity_nrmse": 0.98229455887969,
+        "complexity": 20,
+        "selected": false
+      }
+    }
+  ]
+}
